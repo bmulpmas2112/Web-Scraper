@@ -1,2 +1,1 @@
-# Web-Scraper
-Followed a tutorial on how to code a web scraper
+I followed a tutorial on how to code a web scraper as I was interested in it. However, while it works, it doesn't work for every website I give it. I'm not too technical in this area, but I'm guessing it's due to the website's security not allowing it.
